@@ -3,9 +3,21 @@
 [![ROS 2](https://img.shields.io/badge/ROS%202-Humble%20%2F%20Iron-blue?logo=ros)](https://docs.ros.org/)
 [![CAD](https://img.shields.io/badge/CAD-Onshape%20%7C%20SolidWorks-orange?logo=autodesk)](https://www.onshape.com/)
 [![Firmware](https://img.shields.io/badge/Firmware-Arduino%20%7C%20micro--ROS-green?logo=arduino)](https://arduino.cc)
+[![Video Demo](https://img.shields.io/badge/Video-1080p%20Assembly%20Demo-red?logo=youtube)](media/assembly_video.mp4)
 [![License](https://img.shields.io/badge/License-MIT-brightgreen.svg)](LICENSE)
 
 This repository contains the complete mechanical CAD designs, assembly sequencing, firmware calibration routines, and algorithmic specifications for a quadruped robot platform. The project covers both the Onshape/SolidWorks Exploded CAD Assembly for the desktop prototype and a comprehensive system engineering roadmap for scaling up to a 10-14 kg dynamic quadruped robot.
+
+---
+
+## Visual Demonstration & Exploded Assembly Video
+
+> **Interactive Video Demonstration:** Watch the complete 3D exploded view and assembly sequence animation below.
+
+[![CAD Exploded View & Assembly Animation](images/assembly_preview.gif)](media/assembly_video.mp4)
+
+* Click to download / stream the full 1080p 60FPS video: **[`media/assembly_video.mp4`](media/assembly_video.mp4)**
+* Video Duration: **01:01** | Resolution: **1920x1080 Full HD** | Source: **Onshape CAD Explode Sequencing**
 
 ---
 
@@ -18,7 +30,8 @@ This repository contains the complete mechanical CAD designs, assembly sequencin
    - [B. Actuators and Power Transmission](#b-actuators-and-power-transmission)
    - [C. Electronics and Embedded Controllers](#c-electronics-and-embedded-controllers)
    - [D. Software and Control Algorithms](#d-software-and-control-algorithms)
-4. [Assembly, Bill of Materials and Exploded View](#4-assembly-bill-of-materials-and-exploded-view)
+4. [Assembly, Bill of Materials and CAD Breakdown](#4-assembly-bill-of-materials-and-cad-breakdown)
+   - [Assembly Video Breakdown](#assembly-video-breakdown)
    - [Exploded View CAD Sequencing](#exploded-view-cad-sequencing)
    - [Assembled CAD Model](#assembled-cad-model)
    - [Bill of Materials (BOM)](#bill-of-materials-bom)
@@ -148,7 +161,24 @@ Delta_Z_i = Kp * (Target_Angle - Current_IMU_Angle) + Kd * Angular_Velocity
 
 ---
 
-## 4. Assembly, Bill of Materials and Exploded View
+## 4. Assembly, Bill of Materials and CAD Breakdown
+
+### Assembly Video Breakdown
+
+The demonstration video showcases the comprehensive 13-stage exploded view animation:
+
+```text
+Assembly Video Timeline:
+[00:00 - 00:15] Stage 1-4: Lateral hip actuator seating and servo bracket alignment.
+[00:15 - 00:35] Stage 5-8: Upper and lower leg linkages mounting with M3 fasteners.
+[00:35 - 00:48] Stage 9-11: Central cable channel routing and internal chassis mating.
+[00:48 - 01:01] Stage 12-13: Top protective cover installation and final assembled inspection.
+```
+
+- Direct Video File: [`media/assembly_video.mp4`](media/assembly_video.mp4)
+- Animated Preview: [`images/assembly_preview.gif`](images/assembly_preview.gif)
+
+---
 
 ### Exploded View CAD Sequencing
 The mechanical assembly and exploded view step-sequencing were modeled in **Onshape** and exported to SolidWorks and STEP standards.
@@ -162,12 +192,6 @@ The mechanical assembly and exploded view step-sequencing were modeled in **Onsh
 ### Assembled CAD Model
 
 ![Assembled Quadruped Model](images/assembled_model.png)
-
----
-
-### Video Demonstration
-The exploded-to-assembled animation is available in the [`media/`](media/) directory:
-- **Exploded Assembly Video:** [`media/assembly_video.mp4`](media/assembly_video.mp4)
 
 ---
 
@@ -220,10 +244,11 @@ quadruped-robot-design-docs/
 │   ├── SG90 - Micro Servo 9g - Tower Pro.6.SLDPRT  # Micro Servo CAD Model Component 4
 │   └── B18.3.4M - 3 x 0.5 x 12 SBHCS --C.SLDPRT    # M3 Button Head Cap Screw Fastener
 ├── images/
+│   ├── assembly_preview.gif                        # Animated Exploded & Assembly Demo
 │   ├── exploded_view.png                           # Onshape Exploded View Interface Snapshot
 │   └── assembled_model.png                         # Assembled CAD Model Rendering
 ├── media/
-│   └── assembly_video.mp4                          # Complete Assembly and Explode Demonstration Video
+│   └── assembly_video.mp4                          # Complete Assembly and Explode Demonstration Video (1080p)
 ├── scripts/
 │   └── servo_zero_calibration.ino                  # Dual-Mode (GPIO / PCA9685) Servo Zeroing Sketch
 └── README.md                                       # Comprehensive Engineering Documentation
@@ -260,3 +285,4 @@ quadruped-robot-design-docs/
 
 ---
 
+*Authored and Maintained for Smart Methods Quadruped Robotics Development.*
